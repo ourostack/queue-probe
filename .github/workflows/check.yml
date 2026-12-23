@@ -1,4 +1,4 @@
-name: Check
+name: Check # App-armed workflow test
 on:
   pull_request:
   merge_group:
