@@ -14,7 +14,7 @@
 # line 11 of rebase ahead
 # line 12 of rebase ahead
 # line 13 of rebase ahead
-# bottom: as it was
+# bottom: changed by the entry ahead
 name: ahead
 on: workflow_dispatch
 jobs:
