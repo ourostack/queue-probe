@@ -1,0 +1,24 @@
+# merge same
+# top: as it was
+# line 0 of merge same
+# line 1 of merge same
+# line 2 of merge same
+# line 3 of merge same
+# line 4 of merge same
+# line 5 of merge same
+# line 6 of merge same
+# line 7 of merge same
+# line 8 of merge same
+# line 9 of merge same
+# line 10 of merge same
+# line 11 of merge same
+# line 12 of merge same
+# line 13 of merge same
+# bottom: as it was
+name: same
+on: workflow_dispatch
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'

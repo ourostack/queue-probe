@@ -1,0 +1,24 @@
+# merge ahead
+# top: as it was
+# line 0 of merge ahead
+# line 1 of merge ahead
+# line 2 of merge ahead
+# line 3 of merge ahead
+# line 4 of merge ahead
+# line 5 of merge ahead
+# line 6 of merge ahead
+# line 7 of merge ahead
+# line 8 of merge ahead
+# line 9 of merge ahead
+# line 10 of merge ahead
+# line 11 of merge ahead
+# line 12 of merge ahead
+# line 13 of merge ahead
+# bottom: as it was
+name: ahead
+on: workflow_dispatch
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'
