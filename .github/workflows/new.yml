@@ -1,0 +1,24 @@
+# rebase new
+# top: as it was
+# line 0 of rebase new
+# line 1 of rebase new
+# line 2 of rebase new
+# line 3 of rebase new
+# line 4 of rebase new
+# line 5 of rebase new
+# line 6 of rebase new
+# line 7 of rebase new
+# line 8 of rebase new
+# line 9 of rebase new
+# line 10 of rebase new
+# line 11 of rebase new
+# line 12 of rebase new
+# line 13 of rebase new
+# bottom: as it was
+name: new
+on: workflow_dispatch
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'

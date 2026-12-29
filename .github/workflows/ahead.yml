@@ -1,0 +1,24 @@
+# rebase ahead
+# top: as it was
+# line 0 of rebase ahead
+# line 1 of rebase ahead
+# line 2 of rebase ahead
+# line 3 of rebase ahead
+# line 4 of rebase ahead
+# line 5 of rebase ahead
+# line 6 of rebase ahead
+# line 7 of rebase ahead
+# line 8 of rebase ahead
+# line 9 of rebase ahead
+# line 10 of rebase ahead
+# line 11 of rebase ahead
+# line 12 of rebase ahead
+# line 13 of rebase ahead
+# bottom: as it was
+name: ahead
+on: workflow_dispatch
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'

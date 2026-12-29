@@ -1,0 +1,24 @@
+# rebase quiet
+# top: as it was
+# line 0 of rebase quiet
+# line 1 of rebase quiet
+# line 2 of rebase quiet
+# line 3 of rebase quiet
+# line 4 of rebase quiet
+# line 5 of rebase quiet
+# line 6 of rebase quiet
+# line 7 of rebase quiet
+# line 8 of rebase quiet
+# line 9 of rebase quiet
+# line 10 of rebase quiet
+# line 11 of rebase quiet
+# line 12 of rebase quiet
+# line 13 of rebase quiet
+# bottom: as it was
+name: quiet
+on: workflow_dispatch
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'
