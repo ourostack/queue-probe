@@ -1,0 +1,24 @@
+# squash same
+# top: as it was
+# line 0 of squash same
+# line 1 of squash same
+# line 2 of squash same
+# line 3 of squash same
+# line 4 of squash same
+# line 5 of squash same
+# line 6 of squash same
+# line 7 of squash same
+# line 8 of squash same
+# line 9 of squash same
+# line 10 of squash same
+# line 11 of squash same
+# line 12 of squash same
+# line 13 of squash same
+# bottom: as it was
+name: same
+on: workflow_dispatch
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'

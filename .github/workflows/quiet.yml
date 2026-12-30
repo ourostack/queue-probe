@@ -1,0 +1,24 @@
+# squash quiet
+# top: as it was
+# line 0 of squash quiet
+# line 1 of squash quiet
+# line 2 of squash quiet
+# line 3 of squash quiet
+# line 4 of squash quiet
+# line 5 of squash quiet
+# line 6 of squash quiet
+# line 7 of squash quiet
+# line 8 of squash quiet
+# line 9 of squash quiet
+# line 10 of squash quiet
+# line 11 of squash quiet
+# line 12 of squash quiet
+# line 13 of squash quiet
+# bottom: as it was
+name: quiet
+on: workflow_dispatch
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'
